@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Нужные Машины — продажа специальной техники в Беларуси</title>
+  <meta name="description" content="Продажа новой специальной техники по всей Беларуси: мини-экскаваторы, гусеничные экскаваторы и мини-погрузчики. Цена по запросу, гарантия 1 год.">
+  <link rel="preload" href="assets/logo-needed-machines.png" as="image">
+  <link rel="preload" href="assets/hero-machine.jpeg" as="image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Нужные Машины">
+        <img src="assets/logo-needed-machines.png" alt="Нужные Машины — продажа специальной техники" width="190" height="48">
+      </a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#selection">Подбор техники</a>
+        <a href="#terms">Условия</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="header-cta btn btn--primary btn--magnetic" href="#selection">Запросить подбор</a>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+      <a href="#catalog">Каталог</a>
+      <a href="#selection">Подбор техники</a>
+      <a href="#terms">Условия</a>
+      <a href="#benefits">Преимущества</a>
+      <a href="#contacts">Контакты</a>
+      <a class="btn btn--primary" href="#selection">Запросить подбор</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero-layer hero-layer--concrete"></div>
+        <div class="hero-layer hero-layer--grid"></div>
+        <div class="hero-layer hero-layer--dust"></div>
+        <div class="hero-layer hero-layer--metal-line hero-layer--metal-line-1"></div>
+        <div class="hero-layer hero-layer--metal-line hero-layer--metal-line-2"></div>
+        <div class="hero-layer hero-layer--red-line hero-layer--red-line-1"></div>
+        <div class="hero-layer hero-layer--red-line hero-layer--red-line-2"></div>
+        <div class="hero-layer hero-layer--red-line hero-layer--red-line-3"></div>
+      </div>
+
+      <div class="hero__inner">
+        <div class="hero__content reveal">
+          <p class="eyebrow">
+            <span class="eyebrow__line"></span>
+            Вся Беларусь · Новая техника
+          </p>
+          <h1>Спецтехника для стройки, земли и тяжёлых задач</h1>
+          <p class="lead">Новая техника с гарантией 1 год. Мини-экскаваторы, гусеничные экскаваторы и мини-погрузчики по всей Беларуси.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--magnetic btn--lg" href="#selection">Подобрать технику</a>
+            <a class="btn btn--secondary btn--magnetic btn--lg" href="#request">Узнать цену и наличие</a>
+          </div>
+          <div class="hero__badges" aria-label="Ключевые условия">
+            <span class="badge-pill">Новая техника</span>
+            <span class="badge-pill">Гарантия 1 год</span>
+            <span class="badge-pill">Цена по запросу</span>
+            <span class="badge-pill">Вся Беларусь</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" id="heroVisual">
+          <div class="hero-layer hero-layer--machine">
+            <div class="hero__frame">
+              <img src="assets/hero-machine.jpeg" alt="Спецтехника на строительной площадке" width="720" height="540" loading="eager" decoding="async">
+              <div class="hero__frame-shine"></div>
+            </div>
+          </div>
+          <div class="steel-card reveal reveal--delay">
+            <div class="steel-card__accent"></div>
+            <strong>Часть техники в наличии, часть под заказ</strong>
+            <span>Оставьте заявку — пришлём доступные варианты по наличию и поставке.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section categories" aria-labelledby="categories-title">
+      <div class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__line"></span>Категории</p>
+        <h2 id="categories-title">Техника под реальные задачи</h2>
+        <p>Подберём модель под задачу, грунт, доступ и бюджет — не заставляем гадать по каталогу.</p>
+      </div>
+
+      <div class="category-grid">
+        <article class="category-card reveal">
+          <div class="category-card__top">
+            <span class="category-card__num">01</span>
+            <div class="category-card__accent"></div>
+          </div>
+          <h3>Мини-экскаваторы</h3>
+          <p class="category-card__benefit">Компактная техника для работы в стеснённых условиях и на частных объектах.</p>
+          <ul class="category-card__tasks">
+            <li>Траншеи и коммуникации</li>
+            <li>Котлованы и фундаменты</li>
+            <li>Благоустройство участка</li>
+            <li>Работа в ограниченном пространстве</li>
+          </ul>
+          <a class="category-card__link" href="#catalog" data-filter="Мини-экскаватор">Смотреть варианты <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="category-card reveal reveal--delay">
+          <div class="category-card__top">
+            <span class="category-card__num">02</span>
+            <div class="category-card__accent"></div>
+          </div>
+          <h3>Гусеничные экскаваторы</h3>
+          <p class="category-card__benefit">Мощная техника для земляных работ, карьеров и тяжёлой строительной нагрузки.</p>
+          <ul class="category-card__tasks">
+            <li>Земляные работы и котлованы</li>
+            <li>Подготовка стройплощадок</li>
+            <li>Карьерные задачи</li>
+            <li>Демонтаж и планировка</li>
+          </ul>
+          <a class="category-card__link" href="#catalog" data-filter="Гусеничный экскаватор">Смотреть варианты <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="category-card reveal reveal--delay-2">
+          <div class="category-card__top">
+            <span class="category-card__num">03</span>
+            <div class="category-card__accent"></div>
+          </div>
+          <h3>Мини-погрузчики</h3>
+          <p class="category-card__benefit">Универсальная техника для погрузки, перемещения материалов и работы с навесным оборудованием.</p>
+          <ul class="category-card__tasks">
+            <li>Погрузка и разгрузка</li>
+            <li>Перемещение материалов</li>
+            <li>Планировка и уборка</li>
+            <li>Работа с навесным оборудованием</li>
+          </ul>
+          <a class="category-card__link" href="#catalog" data-filter="Мини-погрузчик">Смотреть варианты <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="section catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section__head section__head--row reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>Каталог</p>
+          <h2 id="catalog-title">Модели для подбора</h2>
+          <p>Цена по запросу — зависит от модели, комплектации и условий поставки. Характеристики уточняются при запросе.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Фильтр каталога">
+          <button class="filter is-active" type="button" data-filter="all">Все</button>
+          <button class="filter" type="button" data-filter="Мини-экскаватор">Мини-экскаваторы</button>
+          <button class="filter" type="button" data-filter="Гусеничный экскаватор">Гусеничные</button>
+          <button class="filter" type="button" data-filter="Мини-погрузчик">Мини-погрузчики</button>
+        </div>
+      </div>
+      <div class="machine-grid" id="machineGrid"></div>
+    </section>
+
+    <!-- CTA 1 -->
+    <section class="cta-band reveal" aria-label="Призыв к действию">
+      <div class="cta-band__accent" aria-hidden="true"></div>
+      <div class="cta-band__inner">
+        <p class="cta-band__text">Опишите задачу — подберём технику и пришлём варианты.</p>
+        <a class="btn btn--primary btn--magnetic btn--lg" href="#selection">Получить подбор</a>
+      </div>
+    </section>
+
+    <!-- SELECTION FORM -->
+    <section class="section selection" id="selection" aria-labelledby="selection-title">
+      <div class="selection__wrap reveal">
+        <div class="selection__accent" aria-hidden="true"></div>
+        <div class="selection__header">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>Подбор техники</p>
+          <h2 id="selection-title">Не знаете, какая техника нужна? Подберём под задачу.</h2>
+          <p>Укажите, что нужно копать, грузить или планировать — подберём подходящую машину.</p>
+        </div>
+
+        <form class="selection-form" id="selectionForm" novalidate>
+          <div class="form-row">
+            <label>
+              Что нужно делать
+              <select name="task_type" required>
+                <option value="">Выберите задачу</option>
+                <option value="Копать">Копать</option>
+                <option value="Грузить">Грузить</option>
+                <option value="Планировать">Планировать</option>
+                <option value="Демонтаж">Демонтаж</option>
+                <option value="Другое">Другое</option>
+              </select>
+              <span class="field-error" role="alert"></span>
+            </label>
+            <label>
+              Где работает техника
+              <select name="location" required>
+                <option value="">Выберите объект</option>
+                <option value="Стройка">Стройка</option>
+                <option value="Участок">Участок</option>
+                <option value="Карьер">Карьер</option>
+                <option value="Город">Город</option>
+                <option value="Помещение">Помещение</option>
+              </select>
+              <span class="field-error" role="alert"></span>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              Нужна техника
+              <select name="urgency" required>
+                <option value="">Выберите срок</option>
+                <option value="Срочно">Срочно</option>
+                <option value="В течение месяца">В течение месяца</option>
+                <option value="Под проект">Под проект</option>
+              </select>
+              <span class="field-error" role="alert"></span>
+            </label>
+            <label>
+              Контакт (телефон или email)
+              <input type="text" name="contact" placeholder="+375 ... или email" required autocomplete="tel">
+              <span class="field-error" role="alert"></span>
+            </label>
+          </div>
+          <label>
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Опишите задачу, грунт, ограничения по габаритам"></textarea>
+          </label>
+          <button class="btn btn--primary btn--magnetic btn--lg" type="submit">Получить подбор техники</button>
+          <p class="form-success" hidden role="status">Заявка подготовлена — откроется почтовый клиент.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- TERMS -->
+    <section class="section terms" id="terms" aria-labelledby="terms-title">
+      <div class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__line"></span>Условия</p>
+        <h2 id="terms-title">Прозрачные условия работы</h2>
+      </div>
+      <div class="terms-grid">
+        <article class="terms-card reveal">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Регион</strong>
+          <span>Продажа по всей Беларуси</span>
+        </article>
+        <article class="terms-card reveal reveal--delay">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Состояние</strong>
+          <span>Только новая техника</span>
+        </article>
+        <article class="terms-card reveal reveal--delay">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Гарантия</strong>
+          <span>1 год</span>
+        </article>
+        <article class="terms-card reveal reveal--delay-2">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Цена</strong>
+          <span>По запросу</span>
+        </article>
+        <article class="terms-card reveal reveal--delay">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Наличие</strong>
+          <span>Часть в наличии, часть под заказ</span>
+        </article>
+        <article class="terms-card reveal reveal--delay-2">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Доставка</strong>
+          <span>Возможна, условия обсуждаются</span>
+        </article>
+        <article class="terms-card reveal reveal--delay-2">
+          <div class="terms-card__icon" aria-hidden="true"></div>
+          <strong>Лизинг</strong>
+          <span>Лизинговые условия уточняются и будут добавлены после согласования с партнёрами</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="section__head reveal">
+        <p class="eyebrow"><span class="eyebrow__line"></span>Преимущества</p>
+        <h2 id="benefits-title">Почему работать с нами</h2>
+      </div>
+      <div class="benefits-grid">
+        <article class="benefit-card reveal">
+          <span class="benefit-card__num">01</span>
+          <h3>Подбор под задачу</h3>
+          <p>Не просто продаём модель — подберём технику под вашу задачу, грунт и условия работы.</p>
+        </article>
+        <article class="benefit-card reveal reveal--delay">
+          <span class="benefit-card__num">02</span>
+          <h3>Новая техника с гарантией</h3>
+          <p>Только новое оборудование с гарантией 1 год. Без б/у и непонятного происхождения.</p>
+        </article>
+        <article class="benefit-card reveal reveal--delay">
+          <span class="benefit-card__num">03</span>
+          <h3>Помощь с наличием и поставкой</h3>
+          <p>Покажем варианты по наличию и поставке. Часть техники в наличии, часть под заказ.</p>
+        </article>
+        <article class="benefit-card reveal reveal--delay-2">
+          <span class="benefit-card__num">04</span>
+          <h3>Работа по всей Беларуси</h3>
+          <p>Продажа и доставка по всей территории Беларуси. Условия поставки уточняются при запросе.</p>
+        </article>
+        <article class="benefit-card reveal reveal--delay-2">
+          <span class="benefit-card__num">05</span>
+          <h3>Быстрый запрос цены</h3>
+          <p>Запросите цену и статус наличия — ответим по доступным вариантам без лишних обещаний.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA 2 -->
+    <section class="cta-band cta-band--alt reveal" aria-label="Призыв к действию">
+      <div class="cta-band__accent" aria-hidden="true"></div>
+      <div class="cta-band__inner">
+        <p class="cta-band__text">Запросите цену и наличие по нужной категории техники.</p>
+        <a class="btn btn--primary btn--magnetic btn--lg" href="#request">Запросить цену</a>
+      </div>
+    </section>
+
+    <!-- REQUEST FORM -->
+    <section class="section request" id="request" aria-labelledby="request-title">
+      <div class="request__wrap reveal">
+        <div class="request__content">
+          <p class="eyebrow"><span class="eyebrow__line"></span>Заявка</p>
+          <h2 id="request-title">Узнать цену и наличие</h2>
+          <p>Оставьте контакт и задачу — подготовим варианты новой спецтехники под ваши работы.</p>
+          <ul class="request__list">
+            <li>Цена по запросу</li>
+            <li>Гарантия 1 год</li>
+            <li>Новая техника</li>
+          </ul>
+        </div>
+        <form class="request-form" id="requestForm" novalidate>
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Как к вам обращаться" required autocomplete="name">
+            <span class="field-error" role="alert"></span>
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+375 ..." required autocomplete="tel">
+            <span class="field-error" role="alert"></span>
+          </label>
+          <label>
+            Что нужно
+            <select name="category" required>
+              <option value="">Выберите категорию</option>
+              <option>Мини-экскаватор</option>
+              <option>Гусеничный экскаватор</option>
+              <option>Мини-погрузчик</option>
+              <option>Нужен подбор</option>
+            </select>
+            <span class="field-error" role="alert"></span>
+          </label>
+          <label>
+            Задача
+            <textarea name="task" rows="4" placeholder="Например: копать траншеи, грузить грунт, работа на частной стройке"></textarea>
+          </label>
+          <button class="btn btn--primary btn--magnetic" type="submit">Отправить заявку</button>
+          <p class="form-note">Заявка отправляется на <a href="mailto:necessarymachines@gmail.com">necessarymachines@gmail.com</a> через почтовый клиент.</p>
+          <p class="form-success" hidden role="status">Заявка подготовлена — откроется почтовый клиент.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="footer__brand">
+      <img src="assets/logo-needed-machines.png" alt="Нужные Машины" width="210" height="52" loading="lazy">
+      <p>Продажа новой специальной техники по всей Беларуси.</p>
+    </div>
+    <div class="footer__contacts">
+      <strong>Контакты</strong>
+      <a href="mailto:necessarymachines@gmail.com">necessarymachines@gmail.com</a>
+      <span class="footer__placeholder">Телефон будет добавлен</span>
+      <span class="footer__placeholder">WhatsApp будет добавлен</span>
+      <span class="footer__placeholder">Telegram будет добавлен</span>
+    </div>
+    <div class="footer__bottom">
+      <span>© Нужные Машины</span>
+      <span>Новая техника · Гарантия 1 год · Вся Беларусь</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
